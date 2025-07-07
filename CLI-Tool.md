@@ -116,7 +116,8 @@ Index X: END tag      (automatic)
 ./gblninja.sh -i -f firmware.gbl
 </code></pre>
 <h2>Data Formats</h2>
-<pre><code class="language-bash"># File data
+<pre><code class="language-bash">
+# File data
 --data firmware.bin
 
 # Hex string  
