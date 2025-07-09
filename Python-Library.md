@@ -5,7 +5,7 @@ Python port of the Kotlin library with identical functionality for GBL file mani
 ## Installation
 
 ```bash
-pip install gbl-ninja-python
+pip install gbl-ninja==1.0.0
 ```
 
 ## Usage
