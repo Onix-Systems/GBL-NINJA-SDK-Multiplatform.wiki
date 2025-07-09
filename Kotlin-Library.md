@@ -6,23 +6,8 @@ Core Kotlin implementation for parsing and creating GBL files. Full-featured wit
 
 ### Gradle (Kotlin DSL)
 ```kotlin
-repositories {
-    maven("https://jitpack.io")
-}
-
 dependencies {
-    implementation("com.github.VladimirOnix:gbl-ninja:v3")
-}
-```
-
-### Gradle (Groovy)
-```groovy
-repositories {
-    maven { url 'https://jitpack.io' }
-}
-
-dependencies {
-    implementation 'com.github.VladimirOnix:gbl-ninja:v3'
+    implementation(files("libs/gbl-ninja-kotlin.jar"))
 }
 ```
 
