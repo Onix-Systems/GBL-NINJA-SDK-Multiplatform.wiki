@@ -4,14 +4,9 @@ Browser and Node.js compatible implementation with interactive web interface for
 
 ## Installation
 
-### Browser
-```html
-<script src="gbl-library.js"></script>
-```
-
 ### Node.js
 ```bash
-npm install gbl-ninja-js
+npm install gbl-ninja
 ```
 
 ## Usage
