@@ -6,13 +6,13 @@ Swift port with basic support for parsing, creating, and modifying GBL files. Sw
 
 ### Swift Package Manager
 ```swift
-.package(url: "https://github.com/VladimirOnix/gbl-ninja", branch: "main")
+.package(url: "https://github.com/Onix-Systems/GBL-NINJA-SDK-Multiplatform", branch: "main")
 ```
 
 ### Package.swift
 ```swift
 dependencies: [
-    .package(url: "https://github.com/VladimirOnix/gbl-ninja", branch: "main")
+    .package(url: "https://github.com/Onix-Systems/GBL-NINJA-SDK-Multiplatform", branch: "main")
 ],
 targets: [
     .target(
