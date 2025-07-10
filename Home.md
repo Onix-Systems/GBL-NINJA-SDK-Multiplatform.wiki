@@ -9,6 +9,7 @@ GBL-Ninja is a comprehensive toolkit for working with GBL (Gecko Bootloader) fil
 - **[[Python Library]]** - Python port with identical functionality  
 - **[[JavaScript Library]]** - Browser and Node.js compatible with web interface
 - **[[Swift Library]]** - Apple platform implementation
+- **[[Java Library]]** - Java port with identical functionality  
 
 ### Tools
 - **[[CLI Tool]]** - Command-line interface for GBL file manipulation
